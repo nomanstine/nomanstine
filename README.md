@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi there, I'm Abdullah AL Noman 👋
 
-<!--
-**nomanstine/nomanstine** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile! I'm passionate about software development and engineering.
 
-Here are some ideas to get you started:
+## 🌐 Portfolio
+Check out my portfolio: [nomanstine.engineer](https://nomanstine.engineer)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+- 💻 Software Engineer
+- 🌱 Always learning and exploring new technologies
+- 🔭 Working on exciting projects
+- 💬 Feel free to reach out!
+
+## 📊 GitHub Stats
+![Abdullah's GitHub stats](https://github-readme-stats.vercel.app/api?username=nomanstinemake&show_icons=true&theme=radical)
+
+## 🔗 Connect with Me
+- Portfolio: [nomanstine.engineer](https://nomanstine.engineer)
+
+---
+⭐️ From [nomanstinemake](https://github.com/nomanstinemake)
